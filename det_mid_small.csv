@@ -1,0 +1,8 @@
+mode,dist,sigma,N,density,seed,N_I,N_O,n_min,N_T,crosspoints,elapsed_s,success
+deterministic,uniform,0.0,100,0.1,0,64,64,2,4,16384,0.205,1
+deterministic,uniform,0.0,100,0.3,0,64,64,2,4,16384,0.407,1
+deterministic,uniform,0.0,100,0.5,0,64,64,2,4,16384,0.651,1
+deterministic,uniform,0.0,200,0.1,0,64,64,3,9,36864,7.047,1
+deterministic,uniform,0.0,200,0.3,0,64,64,3,9,36864,21.418,1
+deterministic,uniform,0.0,200,0.5,0,64,64,3,9,36864,32.734,1
+deterministic,uniform,0.0,300,0.1,0,64,64,7,49,200704,691.846,1
